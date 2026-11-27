@@ -1,282 +1,250 @@
 <!DOCTYPE html>
-<!--
-  =====================================================================
-  🌐 O MEU SITE — modelo da aula do AMS
-  =====================================================================
-
-  Este arquivo é o seu site inteiro. Ele tem três partes:
-
-    1. O CSS (dentro de <style>): é a ROUPA do site.
-       Cores, letras, tamanhos, cantos arredondados.
-
-    2. O HTML (dentro de <body>): é o ESQUELETO do site.
-       Os títulos, os textos e as listas.
-
-    3. O ROBÔ (dentro de <script>, lá no fim): faz o site se
-       atualizar sozinho quando você muda alguma coisa, sem F5.
-       Não precisa mexer nele.
-
-  Este texto aqui é um COMENTÁRIO: um bilhete para você, que o
-  navegador não mostra na página. No HTML, o comentário começa com
-  os sinais "menor, exclamação, traço, traço" e termina com
-  "traço, traço, maior". No CSS, começa com /* e termina com */.
-
-  🔒 REGRA DE PRIVACIDADE (vale para todo mundo):
-     Este site é PÚBLICO: qualquer pessoa na internet pode ver.
-     Por isso, fale de um INTERESSE seu (hobby, jogo, time, banda...).
-     ✅ Pode: só o seu primeiro nome ou um apelido (e é opcional).
-     ❌ Não pode: foto do seu rosto (nem de colegas), nome da escola,
-        cidade, telefone, e-mail, endereço ou rede social.
-  =====================================================================
--->
 <html lang="pt-BR">
 <head>
-  <!-- "charset" faz os acentos e os emojis aparecerem certinho. -->
   <meta charset="utf-8">
-
-  <!-- Esta linha deixa o site bonito no celular (não precisa mexer). -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- ✏️ TROQUE: o texto que aparece na aba do navegador. -->
-  <title>Eu curto astronomia</title>
+  <title>Eles estão entre nós</title>
 
   <style>
-    /*
-      ===============================================================
-      🎨 CSS = a ROUPA do site
-      ===============================================================
-      Cada bloco funciona assim:
-
-        quem { propriedade: valor; }
-
-      "quem" diz QUAL parte da página vai mudar (ex.: h1 = o título).
-      Dentro das chaves { } vão as mudanças, uma por linha,
-      sempre terminando com ponto e vírgula ;
-
-      Cores podem ser escritas em inglês (red, gold, white...)
-      ou com um código que começa com # (ex.: #ff7a59).
-      Procure "color picker" no Google para achar o código de qualquer cor.
-    */
-
-
-    /* ----- A PÁGINA INTEIRA (o fundo atrás de tudo) ----- */
-    body {
-      /* ✏️ TROQUE: a cor de fundo da página.
-         Aqui é um degradê (uma cor virando outra) de cima para baixo.
-         Quer uma cor só? Apague a linha de baixo e escreva, por exemplo:
-         background: #1b1b3a;                                          */
-      background: linear-gradient(#1b1b3a, #4b2a6b);
-
-      /* ✏️ TROQUE: o tipo de letra do site todo.
-         Experimente: Verdana, Georgia, "Courier New", "Comic Sans MS",
-         "Trebuchet MS" ou Impact. Se o computador não tiver a primeira,
-         ele usa a próxima da lista.                                    */
-      font-family: "Trebuchet MS", Verdana, sans-serif;
-
-      /* Espaço entre a borda da tela e o cartão. */
-      padding: 24px 16px;
-
-      /* Tira a margem que o navegador põe sozinho. */
-      margin: 0;
-
-      /* Faz o fundo cobrir a tela toda, mesmo com pouco texto. */
-      min-height: 100vh;
+    * {
       box-sizing: border-box;
     }
 
-
-    /* ----- O CARTÃO (a caixa clara no meio, com o conteúdo) ----- */
-    main {
-      /* ✏️ TROQUE: a cor do cartão. */
-      background: #fff8e7;
-
-      /* ✏️ TROQUE: a cor do texto. */
-      color: #2b2250;
-
-      /* Espaço entre a borda do cartão e o texto de dentro. */
-      padding: 32px 24px;
-
-      /* ✏️ TROQUE: o quanto os cantos são arredondados.
-         0px = cantos retos · 40px = bem redondinho.                    */
-      border-radius: 24px;
-
-      /* Largura máxima do cartão. No celular ele encolhe sozinho. */
-      max-width: 640px;
-
-      /* "auto" nas laterais centraliza o cartão na tela. */
-      margin: 24px auto;
-
-      /* Espaço entre as linhas de texto (deixa mais fácil de ler). */
-      line-height: 1.5;
+    body {
+      background: linear-gradient(135deg, #002e29, #004f46, #001e1b);
+      font-family: "Trebuchet MS", Verdana, sans-serif;
+      padding: 25px 15px;
+      margin: 0;
+      min-height: 100vh;
+      color: #f0f8f4;
     }
 
+    main {
+      background: #f0f5f0;
+      color: #123b35;
+      padding: 35px 25px;
+      border-radius: 2px;
+      max-width: 850px;
+      margin: 20px auto;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.35);
+      line-height: 1;
+    }
 
-    /* ----- O EMOJI GRANDE lá em cima ----- */
     .emoji {
-      /* ✏️ TROQUE: o tamanho do emoji. */
-      font-size: 80px;
+      font-size: 75px;
       text-align: center;
       margin: 0;
     }
 
-
-    /* ----- O TÍTULO PRINCIPAL (h1) ----- */
     h1 {
-      /* ✏️ TROQUE: a cor do título. */
-      color: #ff7a59;
-
-      /* ✏️ TROQUE: o tamanho do título. */
-      font-size: 40px;
-
-      /* center = no meio · left = à esquerda · right = à direita */
+      color: #005b50;
+      font-size: 42px;
       text-align: center;
-      margin: 8px 0 16px;
-
-      /* Linhas mais juntinhas quando o título quebra (no celular). */
+      margin: 10px 0;
       line-height: 1.2;
     }
 
-
-    /* ----- OS PARÁGRAFOS (p) ----- */
     p {
-      /* ✏️ TROQUE: o tamanho das letras do texto. */
-      font-size: 20px;
+      font-size: 18px;
     }
 
-
-    /* ----- OS SUBTÍTULOS ("3 coisas que eu curto", "Quero aprender") ----- */
     .subtitulo {
-      /* ✏️ TROQUE: a cor dos subtítulos. */
-      color: #6b3fa0;
-      font-size: 24px;
+      color: #006b5b;
+      font-size: 28px;
       font-weight: bold;
-      margin: 32px 0 12px;
+      margin-top: 40px;
+      border-bottom: 2px solid #b5d4c9;
+      padding-bottom: 8px;
     }
 
-
-    /* ----- A LISTA (ul) ----- */
-    ul {
-      /* Tira as bolinhas da lista: os emojis já fazem esse papel. */
-      list-style: none;
+    .relatos {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 5px;
       padding: 0;
+      list-style: none;
     }
 
-
-    /* ----- CADA ITEM DA LISTA (li) ----- */
-    li {
-      /* ✏️ TROQUE: a cor da caixinha de cada item. */
-      background: #ffe3c2;
-
-      font-size: 20px;
-      padding: 12px 16px;
-      border-radius: 12px;
-
-      /* Espaço entre um item e outro. */
-      margin-bottom: 10px;
+    .relatos li {
+      background: #e1ebe5;
+      border: none;
+      border-radius: 18px;
+      padding: 15px;
+      overflow: hidden;
     }
 
+    .relatos h3 {
+      color: #005b50;
+      font-size: 21px;
+      margin: 5px 0;
+    }
 
-    /* ----- O RODAPÉ (a linha pequena no final) ----- */
+    .relatos p {
+      font-size: 15px;
+      color: #42645c;
+      margin-bottom: 12px;
+    }
+
+    .imagem-et {
+      width: 100%;
+      height: 190px;
+      border: none;
+      border-radius: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: transparent;
+      overflow: hidden;
+    }
+
+    .imagem-et img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border: none;
+      border-radius: 13px;
+    }
+
+    
+
     .rodape {
-      font-size: 16px;
+      font-size: 14px;
       text-align: center;
-      opacity: 0.7;  /* deixa o texto um pouco mais clarinho */
-      margin-top: 32px;
+      color: #739087;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 25px 17px;
+      }
+
+      h1 {
+        font-size: 32px;
+      }
+
+      .relatos {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
 
 <body>
-  <!--
-    =================================================================
-    🦴 HTML = o ESQUELETO do site
-    =================================================================
-    O HTML é feito de "etiquetas" (tags). Cada parte abre e fecha:
 
-      <p>   abre um parágrafo
-      </p>  fecha o parágrafo (repare na barra /)
-
-    O texto que você vê na página fica ENTRE a abertura e o fechamento.
-    Troque só o texto e tome cuidado para não apagar os < > nem a /.
-  -->
-
-  <!-- <main> é o cartão claro do meio. Tudo do site fica aqui dentro. -->
   <main>
 
-    <!-- ✏️ TROQUE: o emoji que combina com o seu interesse.
-         No Windows, aperte a tecla Windows + ponto (.) para abrir os emojis. -->
-    <p class="emoji">🔭</p>
+    <p class="emoji">👽</p>
 
-    <!-- ✏️ TROQUE: o título do seu site. <h1> é o título principal. -->
-    <h1>Eu curto astronomia</h1>
+    <h1>Eles estão entre nós</h1>
 
-    <!-- ✏️ TROQUE: uma ou duas frases contando sobre o seu interesse. -->
     <p>
-      Eu adoro olhar o céu à noite. Gosto de descobrir
-      o nome das estrelas e de imaginar como seria viajar até outro planeta.
+      E se a verdade sobre os alienígenas estiver sendo escondida de nós?
+      É difícil acreditar que, em um universo com bilhões de galáxias e
+      trilhões de planetas, a Terra seja o único lugar com vida inteligente.
+
+      Há décadas existem relatos de OVNIs, avistamentos misteriosos e
+      documentos secretos sobre fenômenos inexplicáveis. Será que os
+      governos sabem muito mais do que revelam à população?
+
+      Afinal, será que estamos realmente sozinhos?
     </p>
 
-    <!-- ✏️ TROQUE: o subtítulo da lista. -->
-    <p class="subtitulo">3 coisas que eu curto</p>
+    <p class="subtitulo">🛸 Relatos misteriosos</p>
 
-    <!-- <ul> é uma lista. Cada <li> é um item dela.
-         ✏️ TROQUE o texto de cada item. Quer mais um item?
-         Copie uma linha inteira de <li> até </li> e cole embaixo. -->
-    <ul>
-      <li>🪐 Ver os anéis de Saturno no telescópio</li>
-      <li>🌑 Acompanhar as fases da Lua</li>
-      <li>🚀 Assistir a lançamentos de foguetes ao vivo</li>
+    <ul class="relatos">
+
+      <li>
+        <h3>Varginha - 1996</h3>
+        <p>Um dos casos ufológicos mais famosos do Brasil.</p>
+
+        <div class="imagem-et">
+          <img src="https://s2-g1.glbimg.com/25fTyfeh6eZpOT8zacPyjZ5dReo=/0x0:1700x1065/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/k/r2Ht8rQP6YANALPNBOOA/captura.jpg" alt="Representação do caso Varginha">
+        </div>
+      </li>
+
+      <li>
+        <h3>Luzes de Phoenix - 1997</h3>
+        <p>Estranhas luzes foram observadas no céu do Arizona.</p>
+
+        <div class="imagem-et">
+          <img src="https://aventurasnahistoria.com.br/wp-content/uploads/mciojhcd.jpg" alt="Luzes de Phoenix">
+        </div>
+      </li>
+
+      <li>
+        <h3>Roswell - 1947</h3>
+        <p>Um misterioso incidente que marcou a ufologia mundial.</p>
+
+        <div class="imagem-et">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Roswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt="Representação do caso Roswell">
+        </div>
+      </li>
+
+      <li>
+        <h3>Noite dos OVNIs - 1986</h3>
+        <p>Dezenas de objetos luminosos foram detectados no Brasil.</p>
+
+        <div class="imagem-et">
+          <img src="https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/098E/production/_122664420_bbcbrasil_jornalvaleparaibano_acervoadenirbritto.jpg.webp" alt="Representação da Noite dos OVNIs">
+        </div>
+      </li>
+
+      <li>
+        <h3>Floresta de Rendlesham - 1980</h3>
+        <p>Militares relataram luzes e fenômenos estranhos em uma floresta inglesa.</p>
+
+        <div class="imagem-et">
+          <img src="https://images.alltrails.com/eyJidWNrZXQiOiJhc3NldHMuYWxsdHJhaWxzLmNvbSIsImtleSI6InVwbG9hZHMvcGhvdG8vaW1hZ2UvOTQ4NTgxNTkvYzA1MGM3ZDU0MzEyMmMwMTI4ZWM5ZTY4ZmYxNzMxYzQuanBnIiwiZWRpdHMiOnsidG9Gb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjp7IndpZHRoIjoiNTAwIiwiaGVpZ2h0IjoiNTAwIiwiZml0IjoiaW5zaWRlIn0sInJvdGF0ZSI6bnVsbCwianBlZyI6eyJ0cmVsbGlzUXVhbnRpc2F0aW9uIjp0cnVlLCJvdmVyc2hvb3REZXJpbmdpbmciOnRydWUsIm9wdGltaXNlU2NhbnMiOnRydWUsInF1YW50aXNhdGlvblRhYmxlIjozfX19" alt="Representação do caso Rendlesham">
+        </div>
+      </li>
+
     </ul>
 
-    <!-- ✏️ TROQUE: mais uma parte do site, com um subtítulo e um texto. -->
-    <p class="subtitulo">Quero aprender</p>
-    <p>
-      Um dia quero criar um aplicativo que mostra quais planetas
-      dá para ver no céu em cada noite.
-    </p>
 
-    <!-- ✏️ TROQUE: o seu PRIMEIRO NOME ou um apelido. Também pode apagar.
-         🔒 Nada de sobrenome, escola, cidade ou contato. -->
-    <p class="rodape">Feito com HTML e CSS por Astro ✨</p>
+
+    <div class="aprender">
+      <p>
+
+      </p>
+    </div>
+
+    <p class="rodape">
+      Feito com HTML e CSS por Astro ✨
+      <br>
+      A verdade está lá fora...
+    </p>
 
   </main>
 
-  <!--
-    🤖 O ROBÔ QUE ATUALIZA SOZINHO (não precisa mexer nem apagar)
-
-    Isto é JavaScript, a terceira linguagem da web: ela dá COMPORTAMENTO
-    para a página. De 10 em 10 segundos, o robô pergunta para o GitHub
-    se o seu site mudou. Se mudou, ele recarrega a página sozinho.
-    Assim, depois do commit, é só esperar: não precisa apertar F5.
-
-    No laboratório o robô fica parado (lá o resultado já muda na hora).
-  -->
   <script>
-    // Aqui o robô guarda o seu site do jeito que ele está agora.
     let versaoGuardada = null;
 
-    // A tarefa do robô: buscar o site de novo e comparar.
     async function conferir() {
       try {
-        // Pede o site ao GitHub, sem usar a cópia velha do navegador.
-        const resposta = await fetch(location.pathname + '?robo=' + Date.now(), { cache: 'no-store' });
+        const resposta = await fetch(
+          location.pathname + '?robo=' + Date.now(),
+          { cache: 'no-store' }
+        );
+
         const versaoNova = await resposta.text();
 
         if (versaoGuardada === null) {
-          versaoGuardada = versaoNova;   // primeira vez: só guarda
+          versaoGuardada = versaoNova;
         } else if (versaoNova !== versaoGuardada) {
-          location.reload();             // mudou: recarrega a página
+          location.reload();
         }
       } catch (erro) {
-        // Sem internet agora? Tudo bem: tenta de novo daqui a pouco.
+        // Tenta novamente depois.
       }
     }
 
-    // Só liga o robô quando o site está no ar (endereço com http).
     if (location.protocol.startsWith('http')) {
       conferir();
-      setInterval(conferir, 10000);    // 10000 milissegundos = 10 segundos
+      setInterval(conferir, 10000);
     }
   </script>
+
 </body>
 </html>
